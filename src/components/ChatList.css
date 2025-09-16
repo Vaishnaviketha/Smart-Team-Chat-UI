@@ -1,0 +1,70 @@
+.chatlist-container {
+  text-align: center;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.chat-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.chat-card {
+  width: 350px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 15px 20px;
+  text-align: left;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.chat-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0077ff;
+}
+
+.chat-message {
+  font-size: 14px;
+  color: #555;
+  margin: 5px 0;
+}
+
+.chat-time {
+  font-size: 12px;
+  color: gray;
+  text-align: right;
+}
+
+.new-chat-btn {
+  display: inline-block;
+  margin-top: 30px;
+  background: #0077ff;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.new-chat-btn:hover {
+  background: #0056cc;
+}
